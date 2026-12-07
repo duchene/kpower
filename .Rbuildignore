@@ -4,3 +4,5 @@
 ^\.Rproj\.user$
 ^\.pre-commit-config\.yaml$
 ^BRIEF\.md$
+^CITATION\.cff$
+^manuscript$

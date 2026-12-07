@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use kpower, please cite it using the metadata below."
+title: "Assessing Statistical Power in Phylogenetic Mixture Model Choice with kpower"
+type: software
+authors:
+  - family-names: "Duchêne"
+    given-names: "David A."
+    orcid: "https://orcid.org/0000-0002-5479-1974"
+  - family-names: "Kavanagh"
+    given-names: "Rachel J."
+    orcid: "https://orcid.org/0009-0001-7148-8678"
+  - family-names: "Scheidwasser"
+    given-names: "Neil A."
+    orcid: "https://orcid.org/0000-0001-9922-0289"
+repository-code: "https://github.com/duchene/kpower"
+license: MIT
+version: 0.1.0
+doi: 10.5281/zenodo.24933937
+keywords:
+  - phylogenetics
+  - mixture models
+  - model selection
+  - statistical power
+  - parametric bootstrap
+  - IQ-TREE

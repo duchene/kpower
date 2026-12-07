@@ -1,9 +1,15 @@
 Package: kpower
 Title: Assess Data Power to Discriminate Phylogenetic Mixture Model Categories
 Version: 0.1.0
-Authors@R:
+Authors@R: c(
     person("David", "Duchene", email = "david.duchene@sydney.edu.au",
-           role = c("aut", "cre"))
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-5479-1974")),
+    person("Rachel", "Kavanagh", role = "aut",
+           comment = c(ORCID = "0009-0001-7148-8678")),
+    person("Neil", "Scheidwasser", role = "aut",
+           comment = c(ORCID = "0000-0001-9922-0289"))
+    )
 Description: Assesses the statistical power of an alignment to discriminate
     among phylogenetic mixture models with different numbers of rate or profile
     categories (K), using a parametric bootstrap framework built around IQ-TREE.

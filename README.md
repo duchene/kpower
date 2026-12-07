@@ -1,5 +1,7 @@
 # kpower
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24933937.svg)](https://doi.org/10.5281/zenodo.24933937)
+
 **kpower** is an R package for assessing the statistical power of a sequence alignment to discriminate among
 phylogenetic mixture models with different numbers of categories (K).
 
@@ -27,12 +29,13 @@ criterion.
 ## Installation
 
 ```r
-# Install from GitHub (once the repository is public)
+# Install the development version from GitHub
 # install.packages("remotes")
-remotes::install_github("duchenelab/kpower")
+remotes::install_github("duchene/kpower")
 
-# Or install locally from source
-install.packages("path/to/kpower", repos = NULL, type = "source")
+# Or install a release: download kpower_<version>.tar.gz from
+# https://github.com/duchene/kpower/releases, then
+install.packages("path/to/kpower_<version>.tar.gz", repos = NULL, type = "source")
 ```
 
 ## Quick start
